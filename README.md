@@ -43,7 +43,7 @@ For a reliable offline demonstration, run this from the project folder:
 ```sh
 "./Weather World.app/Contents/MacOS/WeatherWorld" --no-network --weather clear
 ```
-
+fff
 This starts the clear scene with shadows enabled. Keep the application bundle intact. The prebuilt app is for Apple Silicon; build from source on other supported systems. If macOS prevents the downloaded app from opening, use the source-build route below or the standard macOS approval controls after reviewing the source.
 
 ## Windows 10 or 11
